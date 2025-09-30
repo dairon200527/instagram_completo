@@ -1,0 +1,10 @@
+.mofificar_Pagina_reels {
+  display: flex;                  /* Los pone en fila */
+  justify-content: space-between; /* Carrusel a la izquierda, menú a la derecha */
+  align-items: flex-start;        /* Alineación arriba */
+  gap: 5px;                      /* Espacio entre ambos */
+  height: 100vh;                  /* Que ocupe toda la pantalla */
+  box-sizing: border-box;
+}
+
+

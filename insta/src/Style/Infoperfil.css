@@ -1,0 +1,88 @@
+.perfil-container {
+  display: flex;
+  background: black;
+  height: 100vh;
+  justify-content: center;
+  align-items: flex-start; /* Perfil arriba */
+ 
+}
+/* Contenedor del perfil */
+.info-perfil {
+  flex: 1;      
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  font-family: cursive;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  border-radius: 15px;         /* Bordes redondeados */
+}
+
+/* Imagen circular */
+.info-perfil img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #a099ee;   /* Borde con color */
+  transition: transform 0.3s ease;
+}
+
+.info-perfil img:hover {
+  transform: scale(1.10); /* Zoom suave */
+}
+
+/* Botón */
+.info-perfil button {
+  margin: 15px 0;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #d362d3c5, #6c63ff);
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.info-perfil button:hover {
+  background: linear-gradient(45deg, #6c63ff, #a099ee);
+  transform: scale(1.05);
+}
+
+/* Nombre */
+.info-perfil h2 {
+  margin-top: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Profesión / descripción */
+.info-perfil p {
+  color: #ccc;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* Estadísticas */
+.estadisticas {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.estadisticas p {
+  font-size: 16px;
+  color: #fff;
+}
+
+.estadisticas strong {
+  font-size: 18px;
+  color: #a099ee;
+  display: block;
+}

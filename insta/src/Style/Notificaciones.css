@@ -1,0 +1,96 @@
+.modal {
+  position: absolute;
+  bottom: 100px;
+  left: 20px;
+  border-radius: 10px;    
+  padding: 8px 0;
+  min-width: 200px;
+}
+
+.modal-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;                 
+  font-size: 18px;          
+  padding: 12px 15px;       
+  border-radius: 10px;      
+  font-family: cursive;          
+  cursor: pointer;
+}
+
+.modal-noti{
+  color: #ffffff; 
+  font-family: cursive;     
+}
+
+.notification-container {
+  position: relative;
+}
+
+.modal-noti {
+  position: absolute;
+  left: 100%; /* Se posiciona a la derecha del menú */
+  top: 0;
+  width: 350px;
+  max-height: 400px;
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  margin-left: 10px; /* Espacio entre el menú y el modal */
+  overflow: hidden;
+}
+
+.modal-noti-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #dbdbdb;
+  background: #071cffc2;
+}
+
+.modal-noti-header h3 {
+ text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.modal-noti-content {
+  max-height: 330px; 
+  overflow-y: auto;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.notification-item:hover {
+  background-color: #f9f9f9;
+}
+
+.notification-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #d40a0aaf;
+  margin-right: 12px;
+}
+
+.notification-text p {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  color: #262626;
+  line-height: 1.4;
+}
+
+.notification-time {
+  font-size: 12px;
+  color: #8e8e8e;
+}
+
+

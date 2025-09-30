@@ -1,0 +1,10 @@
+
+
+.Img {
+  width: 80%;
+  height: 700px;
+  /*object-fit: cover;*/
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
